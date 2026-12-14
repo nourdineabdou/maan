@@ -17,6 +17,7 @@
             <p class="mt-1 text-muted">{{ __('privacy.data_intro') }}</p>
             <ul class="mt-2 list-inside list-disc space-y-1 text-muted">
                 <li>{{ __('privacy.data_identity') }}</li>
+                <li>{{ __('privacy.data_identity_documents') }}</li>
                 <li>{{ __('privacy.data_contact') }}</li>
                 <li>{{ __('privacy.data_professional') }}</li>
                 <li>{{ __('privacy.data_geo') }}</li>

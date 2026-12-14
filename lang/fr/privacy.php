@@ -10,11 +10,12 @@ return [
 
     'data_title' => 'Données collectées',
     'data_intro' => "Lors de votre inscription et de l'utilisation de l'application, nous collectons :",
-    'data_identity' => 'Identité : nom, prénom, sexe, date de naissance, numéro d\'identité nationale (NNI)',
+    'data_identity' => 'Identité : nom, prénom, sexe, date de naissance',
+    'data_identity_documents' => 'Pièces d\'identité : uniquement sur le site web et l\'application Android, et seulement si vous déposez une demande d\'adhésion, le numéro d\'identité nationale (NNI) et les photos de votre carte d\'identité (recto et verso), utilisés pour vérifier votre identité. L\'application iOS (iPhone, iPad) ne collecte jamais ces informations.',
     'data_contact' => 'Coordonnées : numéro de téléphone, adresse e-mail',
     'data_professional' => 'Informations professionnelles : situation et secteur d\'activité, fonction, employeur',
     'data_geo' => 'Informations géographiques : région, moughataa, commune, localité, adresse',
-    'data_documents' => 'Documents : photo de profil, pièce d\'identité, justificatifs (diplôme, CV, justificatifs de besoins ou de problématiques déclarés)',
+    'data_documents' => 'Documents : photo de profil, justificatifs (diplôme, CV, justificatifs de besoins ou de problématiques déclarés)',
     'data_membership' => 'Données d\'adhésion : statut de votre adhésion, problématiques et besoins déclarés, messages échangés avec l\'administration',
     'data_technical' => 'Données techniques : jeton de notification push (pour vous envoyer des notifications), langue préférée',
 
